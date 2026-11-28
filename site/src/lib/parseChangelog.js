@@ -71,7 +71,10 @@ export function parseChangelog(markdown) {
     }
   }
 
-  return releases
+  // 아직 릴리스되지 않은 [Unreleased]와 항목이 없는 버전은 카드로 그리지 않는다.
+  return releases.filter(
+    (r) => !/^unreleased$/i.test(r.version) && r.sections.some((s) => s.items.length > 0),
+  )
 }
 
 // 섹션 제목(영문 Keep-a-Changelog 키워드)을 한국어 라벨과 색조로 매핑.
