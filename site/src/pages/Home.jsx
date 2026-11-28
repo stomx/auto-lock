@@ -132,7 +132,7 @@ export default function Home() {
             <summary>처음 실행할 때 "확인되지 않은 개발자" 안내가 뜨나요?</summary>
             <ol>
               <li>AutoLock은 오픈소스라 Apple 유료 서명 대신 자체 서명을 씁니다 — 코드는 GitHub에서 공개 검증됩니다.</li>
-              <li>처음 한 번만: <strong>앱을 우클릭 → 열기</strong>를 누르면 macOS 보안 안내에 "열기" 버튼이 생깁니다.</li>
+              <li>처음 한 번만: 차단 안내가 뜬 뒤 <strong>시스템 설정 › 개인정보 보호 및 보안</strong>의 보안 항목에서 <strong>그래도 열기</strong>를 누르고 로그인 암호를 입력합니다.</li>
               <li>
                 자세한 절차는{' '}
                 <a href={INSTALL_URL} target="_blank" rel="noreferrer">설치 안내</a>를 참고하세요.
