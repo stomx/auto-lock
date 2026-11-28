@@ -98,6 +98,9 @@ export default function Home() {
               근접 복귀 시 Keychain에 저장한 로그인 암호를 자동 입력합니다. 암호는{' '}
               <strong>macOS Keychain에만 저장</strong>되며 외부로 전송되지 않습니다.
             </p>
+            <p>
+              실험적 기능입니다. 기기를 블루투스 신호로만 알아보므로, 누군가 같은 신호를 위조하면 잠금이 풀릴 수 있습니다.
+            </p>
             <div className="note">
               일부 보안 환경에선 화면 깨우기까지만 동작합니다. 가장 안정적인 해제는 macOS
               기본 기능인 <strong>Apple Watch Auto Unlock</strong>과 함께 쓰는 것입니다.
