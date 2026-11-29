@@ -76,7 +76,7 @@ xattr -d com.apple.quarantine /Applications/AutoLock.app
    - 가장 안정적인 대안은 **Apple Watch Auto Unlock**
 5. **+ ADD** 버튼 → 라이브 스캔 목록에서 본인 디바이스 선택
 6. 거리 임계값 슬라이더 조정
-   - 거리 임계값: −40 ~ −100 dBm (10 단위, 기본 **−80 dBm**)
+   - 거리 임계값: −40 ~ −100 dBm (5 dBm 단위, 기본 **−80 dBm**)
    - 즉시잠금 임계값은 `거리 임계값 − 10 dBm`로 자동 산정
    - 신호 끊김 허용: 5 ~ 60초 (5초 단위, 기본 **10초**)
 
